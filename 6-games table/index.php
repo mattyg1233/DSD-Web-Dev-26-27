@@ -35,9 +35,9 @@
         echo("<td>".$row['Cost']."</td>");
         echo("<td><img height='100' src='images/".$row['GameImage']."'/></td>");
         // Display an edit button:
-        echo("<td><a href='#'>Edit Row</a></td>");
+        echo("<td><a href='./editGame.php?ID=$row[GamesID]'>Edit Row</a></td>");
         // Display a delete button:
-        echo("<td><a href='#'>Delete Row</a></td>");
+        echo("<td><a href='.\scripts\delete.php?ID=$row[GamesID]'>Delete Row</a></td>");
         echo("</tr>");
     }
 

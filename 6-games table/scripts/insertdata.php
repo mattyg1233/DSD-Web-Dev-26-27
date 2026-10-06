@@ -9,7 +9,7 @@
     
     
 
-    $SQL = "INSERT INTO tblgames (GameName,PlatformID,GenreID,RealeseYear,Cost,AgeRateing) VALUES ('$sGamename','$splatform','$sGenre','$sRelaseYear','$sCost','$sAgeRateing');";
+    $SQL = "INSERT INTO tblgames (GameName,PlatformID,GenreID,RealaseYear,Cost,AgeRateing) VALUES ('$sGamename','$splatform','$sGenre','$sRelaseYear','$sCost','$sAgeRateing');";
     echo($SQL);
     mysqli_query($conn,$SQL);
 ?>

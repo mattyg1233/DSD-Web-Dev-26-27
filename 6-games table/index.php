@@ -6,6 +6,7 @@
     <title>Document</title>
 </head>
 <body>
+    <a href="6-games table\viewgames.php">veiw</a>
     <form action="scripts\insertdata.php" method="post">
         <article>Game name</article>
         <input type="text" name="sgamename" id="gamename"> 

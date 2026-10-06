@@ -1,46 +1,48 @@
+<!-- This page will display all of the details within our games database. This will contain two buttons for every row in our system, one for editing that row, another for deleting that row -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Games Home Page</title>
 </head>
 <body>
-    <a href="6-games table\viewgames.php">veiw</a>
-    <form action="scripts\insertdata.php" method="post">
-        <article>Game name</article>
-        <input type="text" name="sgamename" id="gamename"> 
+    <h1>Games List</h1>
+    <a href=""></a>
 
-        <article>platform</article>
-        <select name="splatform" id="splatform">
-            <option value="1">steam</option>
-            <option value="2">ps</option>
-            <option value="3">xbox</option>
-            <option value="4">switch</option>
-        </select>
+    <?php 
+    require("scripts/connect.php");
+    
+    // Query to get all data from the table:
+    $sql = "SELECT * FROM tblGames";
 
-        <article>genre</article>
-        <select name="sgenre" id="sgenre">
-            <option value="1">fps</option>
-            <option value="2">rpg</option>
-            <option value="3">rougelike</option>
-            <option value="4">platformer</option>
-            <option value="5">soulslike</option>
-            <option value="6">simulator</option>
-        </select>
+    // This will run the above sql query ready to be used on our system:
+    $result = mysqli_query($conn, $sql);
 
-        <article>RealeseYear</article>
-        <input type="year" name="srealeseyear" id="srealeseyear">
+    // This will go through each of the rows and display the game name for them:
+    echo("<table>");
+    echo("<tr>");
+    echo("<th>Game Name</th>");
+    echo("<th>Game Price</th>");
+    echo("<th>Game Image</th>");
+    echo("</tr>");
 
-        <article>Cost</article>
-        <input type="text" name="scost" id="scost">
+    
+    while($row = mysqli_fetch_assoc($result)) {
+        echo("<tr>");
+        echo("<td>".$row['GameName']."</td>");
+        echo("<td>".$row['Cost']."</td>");
+        echo("<td><img height='100' src='images/".$row['GameImage']."'/></td>");
+        // Display an edit button:
+        echo("<td><a href='#'>Edit Row</a></td>");
+        // Display a delete button:
+        echo("<td><a href='#'>Delete Row</a></td>");
+        echo("</tr>");
+    }
 
-        <article>Age rateing</article>
-        <input type="number" max=18 min=0 name="sagerateing" id="sagerateing">
+    echo("</table>");
+    ?>
 
-        <button type="submit"> submit </button>
-
-
-    </form>
 </body>
 </html>

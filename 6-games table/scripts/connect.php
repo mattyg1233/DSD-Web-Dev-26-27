@@ -1,12 +1,12 @@
 <?php
-    $servername = "localhost";
+    $server = "localhost";
     $username = "root";
     $password = "";
     $dbname = "dbgames";
-    
-    $conn = mysqli_connect($servername, $username, $password, $dbname);
 
-    if(!$conn){
-        die("error");
+    $conn = mysqli_connect($server, $username, $password, $dbname);
+
+    if(!$conn) {
+        echo("Error in code");
     }
 ?>

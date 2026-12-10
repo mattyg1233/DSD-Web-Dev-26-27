@@ -1,0 +1,42 @@
+html{
+    background-color: rgba(98, 109, 138, 0.699)
+}
+
+body{
+    font-family:"Comic Sans MS", "Comic Sans", cursive;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    width: 100%;
+    color: #06091fea;
+    justify-content: space-evenly;
+    background-color: rgb(215, 215, 255);
+    border-bottom: 2px solid black;
+}
+
+iframe{
+    width: 100%;
+}
+
+
+a:hover {
+  color: blue;
+  font-weight: bold;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse; 
+}
+
+table th, 
+table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left; 
+  background-color: rgb(14, 156, 156);
+}
+

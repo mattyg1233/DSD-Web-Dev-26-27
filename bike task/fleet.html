@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <title>Quantock Fleet</title>
+    <link rel="stylesheet" href="stylesheet/style.css">
+    <script>
+        // Wrapping everything in the DOMContentLoaded event listener
+        window.addEventListener("DOMContentLoaded", () => {
+            
+            // 1. Your fleet data array definition
+            const fleet = [
+                { code: "BK01", type: "BMX", rate: 6 },
+                { code: "BK02", type: "Tandem", rate: 15 },
+                { code: "BK03", type: "Folding Bike", rate: 8 }
+            ];
+
+            // 2. Select the container element
+            const list = document.querySelector("#fleet-list");
+            
+            // Clear any existing placeholder content inside it
+            list.innerHTML = "";
+            
+            // 3. Loop through your items and dynamically create the elements
+            for (const bike of fleet) {
+                const card = document.createElement("article");
+                card.className = "bike-card";
+                card.textContent = bike.code + " " + bike.type + ", " + bike.rate + " pounds a day";
+                list.appendChild(card);
+            }
+            
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="rates.html">Rates</a>
+            <a href="fleet.html" aria-current="page">Fleet</a>
+            <a href="enquiry.html">Enquiry</a>
+            <a href="booking.php">booking</a>
+            <a href="register.php">register</a>
+            <a href="login.php">login</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Quantock Fleet</h1>
+        
+        <!-- Section: Cheap Bikes -->
+        <section>
+            <h2>lists of bikes</h2>
+            <h3>cheep bikes</h3>
+            <ul class="row list-unstyled">
+                <li class="col-12 col-md-6 col-lg-4 mb-4">
+                    <article class="fleetcard">
+                        <h4>Mountain Bike</h4>
+                        <img src="images/horse_bike.webp" alt="bike" class="fleetimg">
+                        <p>A bike good for going up mountains.</p>
+                        <p class="price fw-bold text-success">£5 per day</p>
+                    </article>
+                </li>
+                <li class="col-12 col-md-6 col-lg-4 mb-4">
+                    <article class="fleetcard">
+                        <h4>Electric Bike</h4>
+                        <img src="images/probably_the_smallest_bike.png" alt="bike" class="fleetimg">
+                        <p>Good for the laziest of people.</p>
+                        <p class="price fw-bold text-success">£2.45 per day</p>
+                    </article>
+                </li>
+                <li class="col-12 col-md-6 col-lg-4 mb-4">
+                    <article class="fleetcard ">
+                        <h4>Double monkey bike no monkey :[</h4>
+                        <img src="images/monkeys_on_bike.jpg" alt="monkey on bike" class="fleetimg ">
+                        <p>Good for riding with monkeys.</p>
+                        <p class="price fw-bold text-success">£4 per day</p>
+                    </article>
+                </li>
+            </ul>
+        </section>    
+
+        <!-- Section: Expensive Bikes -->
+        <section>
+            <h3>expensive bikes</h3>
+            <ul class="fleet">
+                <li>
+                    <article class="card">
+                        <h4>Tricycles</h4>
+                        <img src="images/Watermelon_bike_in_rural_setting.png" alt="bike" class="fleetimg">
+                        <p>when 2 wheels is not enought</p>
+                        <p class="price">£10 per day</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h4>Track Bike</h4>
+                        <img src="images/Stupid'_bikes_to_break_rules_creative_boundaries_Vashon-Maury_Island_Beachcomber.png" alt="bike" class="fleetimg">
+                        <p>for going on tracks ig</p>
+                        <p class="price">£12 per day</p>
+                    </article>
+                </li>
+                <li>
+                    <article class="card">
+                        <h4>monkey bike (comes with a monkey)</h4>
+                        <img src="images/images.jpg" alt="animal on unicycle" class="fleetimg">
+                        <p>made for you fellow companion of the ape decendent comes with monekey if needed</p>
+                        <p class="price">£25 per day</p>
+                    </article>
+                </li>
+            </ul>        
+        </section>
+
+        <!-- Target Destination Container for Dynamic Script Items -->
+        <section>
+            <h3>Dynamic Fleet</h3>
+            <div id="fleet-list">
+                <!-- JavaScript safely injects your dynamic bike articles here -->
+            </div>
+        </section>
+    </main>
+</body>
+</html>

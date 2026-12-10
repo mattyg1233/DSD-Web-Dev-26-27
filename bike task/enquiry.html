@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stylesheet/style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rates.html">Rates</a>
+        <a href="fleet.html">Fleet</a>
+        <a href="enquiry.html" aria-current="page">Enquiry</a>
+        <a href="booking.php">booking</a>
+        <a href="register.php">register</a>
+        <a href="login.php">login</a>
+    </nav>
+    
+    <main>
+        <h1>enquiry</h1>
+        
+    <form action="form" method="post">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" required>
+
+        <label for="phone">Phone</label>
+        <input type="tel" name="phone" id="phone" required>
+
+        <label for="amount">Number of Bikes</label>
+        <input type="number" name="amount" id="amount" min="1" required>
+
+       
+        <label for="date">Start Date:</label>
+        <input type="date" name="startdate" id="date" required>
+
+       
+        <label for="biketype">Bike Type</label>
+        <select name="type" id="biketype">
+            <option value="normal">Normal</option>
+            <option value="electric">Electric</option>
+        </select>
+
+        <label for="helmet">Helmet</label>
+        <input type="checkbox" class="checkbox" name="helmet" id="helmet">
+
+        <fieldset>
+            <legend>Hire Duration</legend>
+
+            <label for="duration1" class="radio">1 day</label>
+            <input type="radio" value="1" name="duration" id="duration1" required class="radio">
+            
+            <label for="duration2" class="radio">2 days</label>
+            <input type="radio" value="2" name="duration" id="duration2" required class="radio">
+            
+            <label for="duration7" class="radio">7 days</label>
+            <input type="radio" value="7" name="duration" id="duration7" required class="radio">
+        </fieldset>
+
+        <button type="submit">Submit</button>
+    </form>
+    </main>
+
+    <footer>
+        ⓒ dont steal my stuff   some contact detail
+    </footer>
+</body>
+</html>

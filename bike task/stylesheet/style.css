@@ -1,0 +1,132 @@
+:root{
+    --formbackground: #00ffff;
+    --text: #0a3968;
+    --formborder: #2a2e31;
+    --formbackground: #50bbbe;
+    --button: #2f4f4f;
+    --navborder: #0000ff;
+    --navbackground: #008b8b;
+    --curentpage: #114141;
+    --background: #81dfdf;
+    --borders: #000000;
+    --cardbackground: #50bbbe;
+    --navfoucus: #00218f;
+    --navtext: #313872ea;
+
+*{
+    box-sizing:  border-box;
+}
+
+
+body{
+    font-family:"Comic Sans MS", "Comic Sans", cursive;
+    color: var(--text) ;
+    margin: 0;
+    background-color: var(--background);
+}
+ 
+}
+
+nav{    
+    border-color: var(--navborder) ;
+    display: flex;        
+    width: 100%; 
+    color:#06091fea ;
+    justify-content: space-evenly;
+    background-color: var(--navbackground);
+    border-bottom: 2px solid var(--navborder);
+}
+
+iframe{
+    width: 100%;
+}
+ 
+a:hover {
+  color: var(--navfoucus);
+  font-weight: bold;
+}
+
+h1{
+    margin: 10px;
+}
+
+h2{
+    margin: 10px;
+}
+
+h3{
+    margin: 10px;
+}
+
+h4{
+    margin: 10px;
+}
+
+
+a[aria-current="page"] {
+  font-weight: bold;
+  color: var(--curentpage);
+}
+
+form label{
+    display: block;
+    margin-bottom: 0.1rem;
+}
+
+form{
+    padding: 4px;
+    box-sizing: border-box; 
+    width: 99%;           
+    padding: 10px;
+    border: 1px solid var(--formborder);
+    background-color: var(--formbackground);
+    border-radius: 4px;
+    margin: 2px;
+    
+}
+
+fieldset{
+    width: 200px;
+}
+
+.fleet{
+    gap: var(--background,2.5rem);
+    list-style-type: none;
+    height: 500px;
+    gap: 1.4rem;
+    padding: 2rem;
+}
+
+.fleetcard{
+    border: 1.5px solid var(--borders);
+    background-color:var(--cardbackground) ;
+    
+    
+}
+
+.price{
+    margin-top: auto; 
+    margin-bottom: 0;
+
+}
+
+input{
+    width: 200px;
+}
+
+.radio{
+    width: 50px;
+}
+
+.checkbox{
+    width: 10px;
+}
+
+button{
+    background-color: var(--button);
+}
+
+.fleetimg{
+    height: 100%;
+    padding: 0px;
+}
